@@ -1,0 +1,5 @@
+Streamlit
+MediaPipe
+opencv-python
+NumPy
+Pandas
